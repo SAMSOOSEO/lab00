@@ -22,7 +22,7 @@ import otter
 grader = otter.Notebook("lab.ipynb")
 
 # %load_ext autoreload
-# %autoreload 2
+# %autoreload 2'
 
 from lab import *
 
